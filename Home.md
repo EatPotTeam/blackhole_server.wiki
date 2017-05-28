@@ -1,1 +1,1 @@
-Welcome to the blackhole_server wiki!
+Oppppps, welcome to the blackhole_server wiki!
