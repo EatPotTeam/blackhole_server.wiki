@@ -11,7 +11,7 @@ Get
 
 "login success"
 
-
+----------
 >## **localhost:8080/submit**
 
 用于用户发送消息，需要传输JSON字段,内容格式由客户端定义。
@@ -24,6 +24,7 @@ Post
 
 "message accepted"
 
+----------
 >## **localhost:8080/pull/id**
 
 用户客户端向后台拉取消息。
