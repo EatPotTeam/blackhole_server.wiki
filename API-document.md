@@ -1,9 +1,9 @@
->**localhost:8080/login/id**
+>## **localhost:8080/login/id**
 
 用于用户登陆，方便后台记录用户id及登陆时间。
 其中id为用户输入昵称。
 
->### Http请求方式
+>Http请求方式
 
 Get
 
@@ -12,7 +12,7 @@ Get
 "login success"
 
 
->**localhost:8080/submit**
+>## **localhost:8080/submit**
 
 用于用户发送消息，需要传输JSON字段,内容格式由客户端定义。
 
@@ -24,7 +24,7 @@ Post
 
 "message accepted"
 
->**localhost:8080/pull/id**
+>## **localhost:8080/pull/id**
 
 用户客户端向后台拉取消息。
 其中id为用户输入昵称。
