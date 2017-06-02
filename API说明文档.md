@@ -57,7 +57,7 @@ Get
     "content": "Hello, world!",
     "time":1495867423793
   }, {
-    "nickname": "shabis"
+    "nickname": "shabis",
     "content": "Hello, another world!",
     "time":1495867423794
   }
