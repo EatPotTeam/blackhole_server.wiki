@@ -5,12 +5,41 @@
 
 >Http请求方式
 
-Post
+Get
 
 >返回结果
 
-"login success"
+如果id存在
 
+```json
+{
+  "result": "login success"
+}
+```
+
+如果id不存在
+
+```json
+{
+  "result": "login fail"
+}
+```
+
+>## **/register**
+
+用于用户一开始获取一个唯一id，用于以后从服务端获取信息
+
+> Http请求方式
+
+Post
+
+> 返回结果
+
+```json
+{
+  "id": "ADBSDDFF"
+}
+```
 
 >## **/messages**
 
