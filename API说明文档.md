@@ -27,7 +27,7 @@ Get
 
 >## **/register**
 
-用于用户一开始获取一个唯一id，用于以后从服务端获取信息
+用于用户一开始获取一个唯一id，用于以后登陆并从服务端获取信息
 
 > Http请求方式
 
@@ -54,7 +54,9 @@ Post
 ```json
 {
   "content": "Hello, world!",
-  "nickname": "123456"
+  "nickname": "123456",
+  "reply": "rbq",
+  "color": "red"
 }
 ```
 
@@ -65,7 +67,9 @@ Post
 ```json
 {
   "content": "Hello, world!",
-  "time": 1495867423793
+  "time": 1495867423793，
+  "reply": "rbq",
+  "color": "red"
 }
 ```
 
@@ -84,11 +88,15 @@ Get
   {
     "nickname": "shapys",
     "content": "Hello, world!",
-    "time":1495867423793
+    "time":1495867423793,
+    "reply": "rbq",
+    "color": "red"
   }, {
     "nickname": "shabis",
     "content": "Hello, another world!",
-    "time":1495867423794
+    "time":1495867423794,
+    "reply": "realrbq",
+    "color": "deep dark"
   }
 ]
 ```
