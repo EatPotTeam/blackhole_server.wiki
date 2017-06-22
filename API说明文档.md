@@ -19,6 +19,8 @@ Get
 
 如果id不存在
 
+状态码：401
+
 ```json
 {
   "result": "login fail"
@@ -82,7 +84,10 @@ Post
 Get
 >返回结果样例
 
+如果id存在：
+
 假设返回2段消息
+
 ```json
 [
   {
@@ -100,3 +105,11 @@ Get
   }
 ]
 ```
+如果id不存在：
+
+状态码：401
+
+```json
+"user undefined"
+```
+
