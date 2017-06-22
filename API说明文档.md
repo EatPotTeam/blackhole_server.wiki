@@ -56,7 +56,7 @@ Post
 ```json
 {
   "content": "Hello, world!",
-  "nickname": "123456",
+  "nickname": "123456",
   "reply": "rbq",
   "color": "red"
 }
@@ -69,7 +69,7 @@ Post
 ```json
 {
   "content": "Hello, world!",
-  "time": 1495867423793，
+  "time": 1495867423793,
   "reply": "rbq",
   "color": "red"
 }
