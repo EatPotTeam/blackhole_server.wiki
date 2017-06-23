@@ -58,7 +58,8 @@ Post
   "content": "Hello, world!",
   "nickname": "123456",
   "reply": "rbq",
-  "color": "red"
+  "color": "red",
+  "sessionId": "sss"
 }
 ```
 
@@ -71,7 +72,8 @@ Post
   "content": "Hello, world!",
   "time": 1495867423793,
   "reply": "rbq",
-  "color": "red"
+  "color": "red",
+  "sessionId": "sss"
 }
 ```
 
@@ -95,13 +97,15 @@ Get
     "content": "Hello, world!",
     "time":1495867423793,
     "reply": "rbq",
-    "color": "red"
+    "color": "red",
+    "sessionId": "sss"
   }, {
     "nickname": "shabis",
     "content": "Hello, another world!",
     "time":1495867423794,
     "reply": "realrbq",
-    "color": "deep dark"
+    "color": "deep dark",
+    "sessionId": "kkk"
   }
 ]
 ```
@@ -112,4 +116,3 @@ Get
 ```json
 "user undefined"
 ```
-
